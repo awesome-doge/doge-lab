@@ -1,2 +1,9 @@
-# doge-lab
-狗博的研究室：YouTube 影片的驗證包，不用相信我，自己跑一次
+# 狗博的研究室
+
+YouTube 頻道[狗博的研究室](https://www.youtube.com/@awesome-doge)的驗證包。影片裡跑過的實驗，程式碼都放在這裡，你可以自己跑一次。
+
+| 集數 | 主題 | 影片 | 驗證包 |
+|---|---|---|---|
+| 1 | 差一個字，1,789 顆比特幣不見了 | [觀看](https://youtu.be/phWZ1Pqa564) | [ep01-coldcard-rng](ep01-coldcard-rng) |
+
+發現錯誤，歡迎開 issue 告訴我。
